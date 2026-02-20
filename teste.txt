@@ -1,0 +1,10 @@
+ O volume na unidade C n∆o tem nome.
+ O N£mero de SÇrie do Volume Ç 5AAA-1ED3
+
+ Pasta de C:\Users\Aluno\Desktop\python\20022026
+
+20/02/2026  08:13    <DIR>          .
+20/02/2026  07:03    <DIR>          ..
+20/02/2026  08:13                 0 teste.txt
+               1 arquivo(s)              0 bytes
+               2 pasta(s)   347.013.296.128 bytes dispon°veis
